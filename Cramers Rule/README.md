@@ -30,5 +30,8 @@ This program uses Cramer's Rule to solve a system of three linear equations with
 - Use the program to solve linear systems in engineering, physics, and other applications.
 ## Author
 Created by Reed Tharp as a part of my Computer Science 1 course-work
+## ScreenShots
+<img width="759" height="308" alt="Screenshot CramersRule" src="https://github.com/user-attachments/assets/9a8d73d8-ab2a-496f-96ba-7db6b5b61df7" />
+
 
 
