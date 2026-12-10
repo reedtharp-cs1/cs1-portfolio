@@ -19,5 +19,7 @@ of pi accurate within the error tolerance.
 ## Author
 Created by Reed Tharp as a part of my Computer Science 1 course-work
 
+## ScreenShot
+<img width="807" height="322" alt="Screenshot ApproximationOfPi" src="https://github.com/user-attachments/assets/d6276056-6e54-4bbd-bc3a-b1e4d0da6474" />
 
 
