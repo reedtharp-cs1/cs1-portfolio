@@ -18,3 +18,5 @@ by using a text file of usernames and their respected passwords.
 - Signing into account and creating a program that the sign in takes it to.
 ## Author
 Created by Reed Tharp as part of my Computer Science 1 coursework
+## Screenshots
+<img width="796" height="290" alt="Screenshot UsernameAndPassword" src="https://github.com/user-attachments/assets/b100c9a7-d372-4f1f-8f42-2c87a147add1" />
