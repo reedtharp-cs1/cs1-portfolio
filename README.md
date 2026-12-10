@@ -11,3 +11,7 @@ My name is Reed Tharp. This portfolio includes projects I completed in Computer 
 - Lists and Tuples
 - File handling
 - Object-oriented programming basics
+## Top 3 programs:
+- Play Pig 2 (Multiplayer)
+- Cramers Rule
+- GPA Calculator
