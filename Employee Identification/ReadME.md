@@ -28,3 +28,7 @@ This program organizes and displays employee information, including each employe
 - Include additional employee information such as job title, department, and hourly pay.
 - Add a feature to save employee records to a file or database.
 - Expand the program into a basic employee management system for a business.
+## Author
+Created by Reed Tharp as a part of my Computer Science 1 course-work
+
+
