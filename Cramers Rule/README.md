@@ -27,4 +27,4 @@ This program uses Cramer's Rule to solve a system of three linear equations with
 - Display the matrices and determinants to show the steps used to solve the system.
 - Expand the program to solve systems with different numbers of variables.
 - Add the ability to distinguish between systems with no solution and infinitely many solutions.
-- Use the program to solve linear systems in engineering, physics, and o
+- Use the program to solve linear systems in engineering, physics, and other applications.
