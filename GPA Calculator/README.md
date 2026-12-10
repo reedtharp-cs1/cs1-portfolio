@@ -28,4 +28,6 @@ This program calculates a student's GPA based on the courses they have taken, th
 - Expand the program to calculate academic progress toward graduation requirements.
 ## Author
 Created by Reed Tharp as a part of my Computer Science 1 course-work.
+## ScreenShots
+<img width="363" height="347" alt="Screenshot GPACalculator" src="https://github.com/user-attachments/assets/7dd31e99-9f94-4abe-93fb-717ce0503d50" />
 
