@@ -1,5 +1,5 @@
-# cs1-portfolio
-My name is Reed Tharp. This portfolio includes projects I completed in computer science 1
+# CS1-portfolio
+My name is Reed Tharp. This portfolio includes projects I completed in Computer Science 1.
 
 ## Skills Practiced:
 
