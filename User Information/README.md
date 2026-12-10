@@ -30,5 +30,8 @@ This program collects and organizes user information, including first name, last
 - Expand the program into a contact directory or customer information management system.
 ## Author
 Created by Reed Tharp as a part of my Computer Science 1 course-work
+## Screenshots
+<img width="398" height="200" alt="Screenshot UserInformation" src="https://github.com/user-attachments/assets/9c135401-6620-477a-af52-86bdcadd0555" />
+
 
 
