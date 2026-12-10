@@ -28,3 +28,7 @@ This program uses Cramer's Rule to solve a system of three linear equations with
 - Expand the program to solve systems with different numbers of variables.
 - Add the ability to distinguish between systems with no solution and infinitely many solutions.
 - Use the program to solve linear systems in engineering, physics, and other applications.
+## Author
+Created by Reed Tharp as a part of my Computer Science 1 course-work
+
+
