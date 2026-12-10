@@ -26,3 +26,6 @@ This program calculates a student's GPA based on the courses they have taken, th
 - Add an option to save course information and GPA results to a file.
 - Create a graphical user interface to make the calculator easier to use.
 - Expand the program to calculate academic progress toward graduation requirements.
+## Author
+Created by Reed Tharp as a part of my Computer Science 1 course-work.
+
