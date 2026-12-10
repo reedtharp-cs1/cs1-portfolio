@@ -28,3 +28,7 @@ This program collects and organizes user information, including first name, last
 - Add the ability to search, edit, or remove user information.
 - Save user information to a CSV file for future reference.
 - Expand the program into a contact directory or customer information management system.
+## Author
+Created by Reed Tharp as a part of my Computer Science 1 course-work
+
+
