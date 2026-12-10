@@ -30,5 +30,9 @@ This program organizes and displays employee information, including each employe
 - Expand the program into a basic employee management system for a business.
 ## Author
 Created by Reed Tharp as a part of my Computer Science 1 course-work
+## Screenshots
+
+<img width="444" height="49" alt="Screenshot EmployeeIdentification" src="https://github.com/user-attachments/assets/b06607cc-7adb-4360-bb37-d55d964198d0" />
+
 
 
