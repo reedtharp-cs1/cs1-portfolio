@@ -28,3 +28,7 @@ This program calculates the monthly payment, total repayment amount, and total i
 - Include an option to make additional principal payments and calculate interest savings.
 - Export the loan amortization table to a CSV file or spreadsheet.
 - Expand the program to compare different home, vehicle, equipment, or business loan options.
+## Author
+Created by Reed Tharp as a part of my Computer Science 1 course-work
+
+
