@@ -30,5 +30,8 @@ This program calculates the monthly payment, total repayment amount, and total i
 - Expand the program to compare different home, vehicle, equipment, or business loan options.
 ## Author
 Created by Reed Tharp as a part of my Computer Science 1 course-work
+## Screenshots
+<img width="625" height="316" alt="Screenshot LoanPayment" src="https://github.com/user-attachments/assets/7bb45ca6-f1d5-4a72-ac22-e6b67d13c514" />
+
 
 
